@@ -20,10 +20,17 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.vab23.NewsReader"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3fa5c9d5-c35c-4bab-b19b-a55f098af2fb"
+      },
+      "NEWS_API_KEY": "$EXPO_PUBLIC_NEWS_API_KEY"
     }
   }
 }
